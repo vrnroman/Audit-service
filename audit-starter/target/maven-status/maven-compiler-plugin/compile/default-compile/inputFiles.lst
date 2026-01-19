@@ -1,0 +1,6 @@
+/app/audit-starter/src/main/java/com/example/audit/AuditAutoConfiguration.java
+/app/audit-starter/src/main/java/com/example/audit/AuditProperties.java
+/app/audit-starter/src/main/java/com/example/audit/AuditPublisher.java
+/app/audit-starter/src/main/java/com/example/audit/model/AuditEvent.java
+/app/audit-starter/src/main/java/com/example/audit/model/AuditPayload.java
+/app/audit-starter/src/main/java/com/example/audit/util/JsonStringSerializer.java
