@@ -1,0 +1,65 @@
+{
+  "type": "record",
+  "name": "AuditEvent",
+  "namespace": "com.example.audit.model",
+  "fields": [
+    {
+      "name": "eventId",
+      "type": "string"
+    },
+    {
+      "name": "timestamp",
+      "type": "string"
+    },
+    {
+      "name": "traceId",
+      "type": ["null", "string"],
+      "default": null
+    },
+    {
+      "name": "principal",
+      "type": ["null", "string"],
+      "default": null
+    },
+    {
+      "name": "serviceName",
+      "type": ["null", "string"],
+      "default": null
+    },
+    {
+      "name": "action",
+      "type": ["null", "string"],
+      "default": null
+    },
+    {
+      "name": "resourceType",
+      "type": ["null", "string"],
+      "default": null
+    },
+    {
+      "name": "resourceId",
+      "type": ["null", "string"],
+      "default": null
+    },
+    {
+      "name": "payload",
+      "type": ["null", {
+        "type": "record",
+        "name": "AuditPayload",
+        "fields": [
+          {
+            "name": "oldState",
+            "type": ["null", "string"],
+            "default": null
+          },
+          {
+            "name": "newState",
+            "type": ["null", "string"],
+            "default": null
+          }
+        ]
+      }],
+      "default": null
+    }
+  ]
+}
